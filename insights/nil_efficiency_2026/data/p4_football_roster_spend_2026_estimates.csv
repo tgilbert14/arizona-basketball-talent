@@ -1,0 +1,72 @@
+# Estimated 2026 football roster spend (revenue share + third-party NIL), midpoint of published range in USD.
+# Source: Baratelli Institute compilation of The Athletic's Sept 2026 roster-budget survey (~70 anonymous sources).
+# 13 of the ACC rows are NIL-NCAA.com model values (flat $15.6M rev share assumption), not survey figures; check the source page for which. ESTIMATES, not disclosures.
+school,conference,est_spend_usd
+Ohio State,Big Ten,51500000
+Oregon,Big Ten,51000000
+Texas,SEC,50000000
+LSU,SEC,48500000
+Texas A&M,SEC,47500000
+Miami (FL),ACC,47000000
+Notre Dame,Independent,44500000
+Ole Miss,SEC,42000000
+Tennessee,SEC,42000000
+Alabama,SEC,40000000
+Texas Tech,Big 12,40000000
+USC,Big Ten,38500000
+Indiana,Big Ten,38000000
+Michigan,Big Ten,38000000
+UCLA,Big Ten,37500000
+Florida,SEC,36000000
+South Carolina,SEC,33500000
+Auburn,SEC,33000000
+Nebraska,Big Ten,33000000
+Georgia,SEC,32500000
+Oklahoma,SEC,31000000
+Clemson,ACC,30500000
+Penn State,Big Ten,30500000
+Wisconsin,Big Ten,29000000
+Missouri,SEC,28500000
+Mississippi State,SEC,27500000
+Florida State,ACC,26500000
+Vanderbilt,SEC,26500000
+Kentucky,SEC,24500000
+Arkansas,SEC,23500000
+TCU,Big 12,23500000
+Maryland,Big Ten,23000000
+Michigan State,Big Ten,23000000
+Northwestern,Big Ten,23000000
+Washington,Big Ten,23000000
+BYU,Big 12,22500000
+SMU,ACC,22000000
+Louisville,ACC,21900000
+North Carolina,ACC,21900000
+Virginia Tech,ACC,21900000
+Georgia Tech,ACC,21800000
+Baylor,Big 12,21500000
+Rutgers,Big Ten,21500000
+Pittsburgh,ACC,21200000
+Virginia,ACC,21100000
+Arizona State,Big 12,21000000
+Illinois,Big Ten,21000000
+Duke,ACC,20500000
+Kansas State,Big 12,20500000
+NC State,ACC,20500000
+California,ACC,20400000
+Stanford,ACC,20300000
+Syracuse,ACC,20100000
+Minnesota,Big Ten,20000000
+Utah,Big 12,20000000
+Wake Forest,ACC,20000000
+West Virginia,Big 12,20000000
+Colorado,Big 12,19500000
+Iowa,Big Ten,19000000
+Purdue,Big Ten,18000000
+UCF,Big 12,17500000
+Houston,Big 12,17000000
+Oklahoma State,Big 12,17000000
+Kansas,Big 12,16000000
+Arizona,Big 12,15500000
+Cincinnati,Big 12,15000000
+Iowa State,Big 12,15000000
+Boston College,ACC,10500000

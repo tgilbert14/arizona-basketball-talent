@@ -136,6 +136,21 @@ Grade classes on what players became, not only how they were rated at 18.
 - Add per-capita state production only after joining a defensible national
   participation denominator; raw captured counts must not masquerade as rates.
 
+## Under consideration: roster budget vs results (added Nov 30, 2026)
+
+A side analysis lives in `insights/nil_efficiency_2026/`. It ranks all Power 4
+teams plus Notre Dame by 2026 wins above what their estimated roster spend
+(revenue share + NIL) predicts. Arizona ranks 6th of 68. Consider adding it to
+the app as a football view next to Talent vs Results, if we decide it's worth it.
+
+Open questions before building it in:
+
+- Are the spend numbers solid enough to show? They are insider survey estimates,
+  and 13 ACC teams use a flat model value instead of survey figures.
+- How do we refresh spend each season, and do we keep prior seasons for trends?
+- Should expected wins adjust for schedule or conference strength?
+- Port the Python scripts to R so it fits the app's pipeline.
+
 ## Data validity standards
 
 - Every metric states its player pool, sample size, time window, and source.
