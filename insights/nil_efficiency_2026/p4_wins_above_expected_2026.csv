@@ -1,0 +1,69 @@
+rank,team,conference,est_spend_usd,spend_source,record,expected_wins,wins_above_expected
+1,Utah,Big 12,20000000,Athletic survey,12-0,6.31,5.69
+2,Wake Forest,ACC,20000000,NIL-NCAA model,11-1,6.31,4.69
+3,Iowa,Big Ten,19000000,Athletic survey,10-2,6.21,3.79
+4,Georgia,SEC,32500000,Athletic survey,11-1,7.46,3.54
+5,BYU,Big 12,22500000,Athletic survey,10-2,6.54,3.46
+6,Arizona,Big 12,15500000,Athletic survey,9-3,5.89,3.11
+7,Houston,Big 12,17000000,Athletic survey,9-3,6.03,2.97
+8,Texas Tech,Big 12,40000000,Athletic survey,11-1,8.16,2.84
+9,Notre Dame,Independent,44500000,Athletic survey,11-1,8.58,2.42
+10,Miami,ACC,47000000,Athletic survey,11-1,8.81,2.19
+11,UCLA,Big Ten,37500000,Athletic survey,10-2,7.93,2.07
+12,Indiana,Big Ten,38000000,Athletic survey,10-2,7.97,2.03
+13,Oklahoma State,Big 12,17000000,Athletic survey,8-4,6.03,1.97
+14,Tennessee,SEC,42000000,Athletic survey,10-2,8.34,1.66
+15,Louisville,ACC,21900000,NIL-NCAA model,8-4,6.48,1.52
+16,Washington,Big Ten,23000000,Athletic survey,8-4,6.58,1.42
+17,Kentucky,SEC,24500000,Athletic survey,8-4,6.72,1.28
+18,USC,Big Ten,38500000,Athletic survey,9-3,8.02,0.98
+19,Texas,SEC,50000000,Athletic survey,10-2,9.09,0.91
+20,Wisconsin,Big Ten,29000000,Athletic survey,8-4,7.14,0.86
+21,Alabama,SEC,40000000,Athletic survey,9-3,8.16,0.84
+22,Clemson,ACC,30500000,Athletic survey,8-4,7.28,0.72
+23,Oklahoma,SEC,31000000,Athletic survey,8-4,7.32,0.68
+24,Stanford,ACC,20300000,NIL-NCAA model,7-5,6.33,0.67
+25,Duke,ACC,20500000,NIL-NCAA model,7-5,6.35,0.65
+26,Virginia,ACC,21100000,NIL-NCAA model,7-5,6.41,0.59
+27,SMU,ACC,22000000,NIL-NCAA model,7-5,6.49,0.51
+28,Auburn,SEC,33000000,Athletic survey,8-4,7.51,0.49
+29,Northwestern,Big Ten,23000000,Athletic survey,7-5,6.58,0.42
+30,Florida,SEC,36000000,Athletic survey,8-4,7.79,0.21
+31,Cincinnati,Big 12,15000000,Athletic survey,6-6,5.84,0.16
+32,Iowa State,Big 12,15000000,Athletic survey,6-6,5.84,0.16
+33,UCF,Big 12,17500000,Athletic survey,6-6,6.07,-0.07
+34,Missouri,SEC,28500000,Athletic survey,7-5,7.09,-0.09
+35,Penn State,Big Ten,30500000,Athletic survey,7-5,7.28,-0.28
+36,Minnesota,Big Ten,20000000,Athletic survey,6-6,6.31,-0.31
+37,Ole Miss,SEC,42000000,Athletic survey,8-4,8.34,-0.34
+38,Arizona State,Big 12,21000000,Athletic survey,6-6,6.4,-0.4
+39,Illinois,Big Ten,21000000,Athletic survey,6-6,6.4,-0.4
+40,Pittsburgh,ACC,21200000,NIL-NCAA model,6-6,6.42,-0.42
+41,Boston College,ACC,10500000,Athletic survey,5-7,5.42,-0.42
+42,Baylor,Big 12,21500000,Athletic survey,6-6,6.44,-0.44
+43,North Carolina,ACC,21900000,NIL-NCAA model,6-6,6.48,-0.48
+44,Virginia Tech,ACC,21900000,NIL-NCAA model,6-6,6.48,-0.48
+45,Nebraska,Big Ten,33000000,Athletic survey,7-5,7.51,-0.51
+46,Oregon,Big Ten,51000000,Athletic survey,8-4,9.18,-1.18
+47,Ohio State,Big Ten,51500000,Athletic survey,8-4,9.22,-1.22
+48,Colorado,Big 12,19500000,Athletic survey,5-7,6.26,-1.26
+49,West Virginia,Big 12,20000000,Athletic survey,5-7,6.31,-1.31
+50,Syracuse,ACC,20100000,NIL-NCAA model,5-7,6.31,-1.31
+51,NC State,ACC,20500000,NIL-NCAA model,5-7,6.35,-1.35
+52,South Carolina,SEC,33500000,Athletic survey,6-6,7.56,-1.56
+53,TCU,Big 12,23500000,Athletic survey,5-7,6.63,-1.63
+54,Florida State,ACC,26500000,Athletic survey,5-7,6.91,-1.91
+55,Kansas,Big 12,16000000,Athletic survey,4-8,5.93,-1.93
+56,LSU,SEC,48500000,Athletic survey,7-5,8.95,-1.95
+57,Michigan,Big Ten,38000000,Athletic survey,6-6,7.97,-1.97
+58,Mississippi State,SEC,27500000,Athletic survey,5-7,7.0,-2.0
+59,California,ACC,20400000,NIL-NCAA model,4-8,6.34,-2.34
+60,Kansas State,Big 12,20500000,Athletic survey,4-8,6.35,-2.35
+61,Maryland,Big Ten,23000000,Athletic survey,4-8,6.58,-2.58
+62,Michigan State,Big Ten,23000000,Athletic survey,4-8,6.58,-2.58
+63,Arkansas,SEC,23500000,Athletic survey,4-8,6.63,-2.63
+64,Vanderbilt,SEC,26500000,Athletic survey,4-8,6.91,-2.91
+65,Purdue,Big Ten,18000000,Athletic survey,3-9,6.12,-3.12
+66,Rutgers,Big Ten,21500000,Athletic survey,3-9,6.44,-3.44
+67,Georgia Tech,ACC,21800000,NIL-NCAA model,3-9,6.47,-3.47
+68,Texas A&M,SEC,47500000,Athletic survey,4-8,8.85,-4.85
